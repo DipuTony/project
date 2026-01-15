@@ -13,7 +13,7 @@ export default function HomePage() {
     <main className="min-h-screen flex items-center justify-center bg-gray-50">
       <div className="w-full max-w-xl bg-white rounded-lg shadow p-6 space-y-6">
         <header className="space-y-2">
-          <h1 className="text-2xl font-semibold">
+          <h1 className="text-2xl font-semibold text-black">
             Evidence Review Workbench
           </h1>
           <p className="text-sm text-gray-600">
@@ -24,13 +24,13 @@ export default function HomePage() {
 
         {/* Role Selector */}
         <section className="space-y-2">
-          <label className="text-sm font-medium">
+          <label className="text-sm font-medium text-gray-700">
             Select role
           </label>
           <select
             value={role}
             onChange={(e) => setRole(e.target.value as Role)}
-            className="w-full border rounded px-3 py-2 text-sm"
+            className="w-full border rounded px-3 py-2 text-sm text-gray-700"
           >
             <option value="viewer">Viewer (read-only)</option>
             <option value="reviewer">Reviewer (edit & submit)</option>

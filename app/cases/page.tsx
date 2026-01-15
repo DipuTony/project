@@ -232,7 +232,7 @@ export default function CasesPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="e.g., PA-10001"
-                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-700"
               />
             </div>
             <div className="w-48">
@@ -244,7 +244,7 @@ export default function CasesPage() {
                 onChange={(e) =>
                   setStatusFilter(e.target.value as CaseStatus | 'ALL')
                 }
-                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-700"
               >
                 {allStatuses.map((status) => (
                   <option key={status} value={status}>
